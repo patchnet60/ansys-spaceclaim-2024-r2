@@ -66,3 +66,4 @@ Yes. Use the Prepare tab to extract volumes, seal gaps, and share topology so me
 Ansys and SpaceClaim are trademarks of Ansys, Inc. This page is an independent quick-start reference and is not affiliated with or endorsed by Ansys.
 
 <!-- m:de1dec634c -->
+
